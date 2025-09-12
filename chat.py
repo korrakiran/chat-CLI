@@ -10,7 +10,7 @@ import json
 import os
 
 # Configure API key from environment variable for security
-api_key = os.getenv("GOOGLE_API_KEY")
+api_key = os.getenv("GOOGLE_API_KEY") #enter your API_KEY here
 if not api_key:
     raise RuntimeError("Missing GOOGLE_API_KEY environment variable. Please set it before running.")
 genai.configure(api_key=api_key)
